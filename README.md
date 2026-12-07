@@ -33,5 +33,6 @@ a dallamot, és a kombó növekedésével robot-táncból fejen pörgésbe és s
 | Sütikígyó – erdei kígyó cukrászsütikkel és viperával | https://fortunewheel-five.vercel.app/kigyo/ |
 | Csillagpong – űrhajós pong, 3 gépi fokozat, sci-fi zene | https://fortunewheel-five.vercel.app/pong/ |
 | Vízibiciklis Mélytengeri Kaland – víz alatti aszteroidás játék | https://fortunewheel-five.vercel.app/vizibicikli/ |
+| Chimney Express – Lemmings-típusú karácsonyi játék: manók ajándékokkal a kéménybe | https://fortunewheel-five.vercel.app/chimney/ |
 
 Minden alkönyvtárban van `qr.png` / `qr.svg` a nyilvános címhez.
